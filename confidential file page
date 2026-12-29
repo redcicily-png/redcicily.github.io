@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confidential Email</title>
+  <link ref="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+  <main id="email"> 
+  <div id="confidential">
+    CONFIDENTIAL  
+    </div>
+   
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.<span class="blurred"> Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</span> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+    <hr>
+    <p>
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <span class="blurred">Excepteur sint occaecat cupidatat non proident</span>, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    </p>
+    
+    <p>
+    Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.<span class="blurred"> Nullam varius</span>, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Etiam tempor. 
+    <hr>
+    Ut ullamcorper, ligula eu tempor congue, eros est euismod turpis, id tincidunt sapien risus a quam. Maecenas fermentum consequat mi. Donec fermentum.
+    </p>
+
+  <div id="top-secret">
+    TOP SECRET
+    </div>
+    </main>
+</body>
+
+</html>
+
+
+
+
+
+  CSS structure for top file.
+
+  #email {
+  padding: 50px;
+  margin-top: 50px;
+  width: 500px;
+  border: 2px double black;
+  max-width: 500px;
+  box-sizing: border-box;
+  box-shadow: 4px 5px;
+
+}
+
+#confidential {
+  transform: rotate(-15deg);
+  display: inline-block;
+  padding: 7px;
+  margin-left: 150px;
+  border: solid red 5px;
+  border-radius: 3px;
+  color: red;
+  font-size: 30px;
+  font-family: monospace;
+}
+#top-secret {
+  transform: rotate(25deg);
+  display: inline-block;
+  padding: 7px;
+  margin-left: 150px;
+  border: solid red 5px;
+  border-radius: 3px;
+  color: red;
+  font-size: 30px;
+  font-family: monospace;
+
+}
+
+.blurred {
+  filter: blur(3px);
+}
+main {
+  background-color: rgb(241, 232, 220);
+  border: 5px double black;
+  margin: auto;
+  box-shadow: 5px;
+}
+body {
+  background-color: white;
+}
+hr {
+  margin-left: -50px;
+  margin-right: -50px;
+  border: none;
+  border-top: 1px solid rgb(198, 151, 89);
+  filter: blur(2px)
+}
