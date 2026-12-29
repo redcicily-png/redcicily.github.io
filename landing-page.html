@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Landing page">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing page for Wretched</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="body">
+<header><h1 class="h1" id="streamer-name">WretchedSickness</h1></header>
+  <main class="main">
+    <h2 class="h2" id="Welcome-message">Welcome to my page!</h2>
+<hr class="hr">
+    <p class="p">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+    <h2 class="h2">There have been ups,</h2>
+      <iframe 
+      class="iframe" 
+      width="560" 
+      height="315" 
+      src="https://www.youtube.com/embed/iSPV1s51ees?si=jDP2ncObtlzvrIBK" 
+	    title="YouTube video player" 
+	    frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>	
+	</iframe>
+
+    <h2 class="h2">and there have been downs,</h2>
+   <iframe 
+   class="iframe"
+   width="560" 
+   height="315" 
+   src="https://www.youtube.com/embed/-UvlPu2-a9Y?si=9VXuBF0wLfqSl8lK" 
+   title="YouTube video player" 
+   frameborder="0" 
+   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	</iframe>
+
+	<h2 class="h2">But I always come back and make sure to try and make those that feel lonely, feel wanted.</h2>
+	<!--add a video of rich hanging out with randos-->
+<iframe 
+class="iframe"
+width="560" 
+height="315" 
+src="https://www.youtube.com/embed/Jf90zfYAMJs?si=nqjsJ_1GkbvpdDVP" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <!-- Add a paragraph describing the genre of games Rich plays -->
+    <p class="p">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+    <h2 class="h2">Some of these games are</h2>
+    <ol class="ol">
+      <li class="li1" data-developer="FromSoftware"><a class="a" href="https://www.youtube.com/watch?v=0ehssikYmqw&list=PLrW1L2eD3JRSI1SY7DeB-6eySj0dL6u-2">Dark Souls Trilogy</a></li>
+      <li class="li2" data-developer="FromSoftware"><a class="a" ref="https://www.youtube.com/watch?v=TNzV885i_TI&list=PLrW1L2eD3JRQZjcjYNk83JASVSADQAgd5">Elden Ring</a></li>
+      <li class="li3" data-developer="Clover Studio"><a class="a" href="https://www.youtube.com/watch?v=KjNUPdfaoZ8&list=PLrW1L2eD3JRRXoRxz3v9SHOVPYthuzmWq">Okami</a></li>
+      <li class="li4" data-developer="Gearbox Software"><a class="a" href="https://www.youtube.com/watch?v=k8EeZKm2rLQ&list=PLrW1L2eD3JRRZcXYljcJhluz4MTetTErJ">Borderlands series</a></li>
+      <li class="li5" data-developer="Capcom"><a class="a" href="https://www.youtube.com/watch?v=wVPvNsNwGVI&list=PLrW1L2eD3JRSQXGXIaZ6Z0hmevMdK6ATO">Monster Hunter series</a></li>
+      <li class="li6" data-developer="________">More?</li>
+    </ol>
+
+    <p class="p">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      <a href="https://www.youtube.com/@Wretchedsickness">YouTube</a>, 
+      <a href="https://www.twitch.tv/WretchedSickness">Twitch</a>, 
+      <a href="https://x.com/Wretchedsicknes">Twitter</a>
+      <!-- I can add more if I need to it aint hard. -->
+    </p>
+
+<hr class="hr">
+<section class="section">
+  <h2 class="h2">Leave me a comment on what games you want to see played!</h2>
+  
+  <form id="game-form">
+    <input type="text" id="game-input" placeholder="Suggest a game..." required>
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- New comment boxes will appear inside this list -->
+  <ul id="comment-list" class="ul"></ul>
+
+<script>
+  const form = document.getElementById('game-form');
+  const input = document.getElementById('game-input');
+  const commentList = document.getElementById('comment-list');
+
+  form.addEventListener('submit', function(event) {
+    // Stop the page from refreshing when the form submits
+    event.preventDefault();
+
+    const gameName = input.value.trim();
+
+    if (gameName !== "") {
+      const newComment = document.createElement('li');
+      newComment.textContent = gameName;
+      
+      commentList.appendChild(newComment);
+      input.value = "";
+    }
+  });
+</script>
+
+
+	<input class="input" type="checkbox" id="comments" name="choice" value="I love games" width:/>
+	<label for="comments" class="label">I love games</label>
+	<input type="checkbox" class="input" id="tiddies" name="choice" value="I love tiddies"/>
+	<label for="tiddies" class="label">I love Tiddies</label>
+  </section>
+  </main>
+</body>
+</html>

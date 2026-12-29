@@ -1,0 +1,104 @@
+.h1, .h2, ul, section, input, label {
+    font-size: 66px;
+    font-family:monospace, sans-serif;
+    text-shadow: 3px 3px 0 #000000;
+    color: rgb(246, 162, 162);
+    background-color: rgba(21, 255, 0, 0.5);
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-align: center;
+    list-style-position: inside;
+}
+.p {
+    font-size: 25px;
+    font-family:monospace, sans-serif;
+    text-shadow: 3px 3px 0 black;
+    color: rgb(246, 162, 162); background-color: rgba(21, 255, 0, 0.5);
+    text-align: center;
+    list-style-position: inside;
+}
+.iframe {
+    display: block;
+    margin: auto;
+
+}
+.body {
+    background-image: url("Wretched-Sickness-animated.gif");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+    background-color:rgb(0, 0, 0);
+}
+.ol {
+    list-style-type: none;
+    font-family: monospace, sans-serif;
+    text-shadow: 3px 3px 0 black;
+    text-align: center;
+    list-style-position: inside;
+    font-size: 44px;
+    color: rgb(254, 51, 210); background-color: rgba(21, 255, 0, 0.5);
+    
+}
+.li1 {
+    background-image: url("Dark_Souls_Cover_Art.jpg");
+    background-repeat: no-repeat;
+    background-size: 180px 200px;
+    background-position: center;
+    padding-top: 280px;
+    border: 8px black double;
+    border-radius: 10px;
+    display:block;
+}
+.li2 {
+        background-image: url("images.webp");
+    background-repeat: no-repeat;
+    background-size: 400px 200px;
+    background-position: center;
+    padding-top: 280px;
+    border: 8px black double;
+    border-radius: 10px;
+    display:block;
+}
+.li3 {
+        background-image: url("images.jpg");
+    background-repeat: no-repeat;
+    background-size: 180px 200px;
+    background-position: center;
+    padding-top: 280px;
+    border: 8px black double;
+    border-radius: 10px;
+    display:block;}
+    .li4 {
+            background-image: url("images (1).jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 200px;
+    background-position: center;
+    padding-top: 280px;
+    border: 8px black double;
+    border-radius: 10px;
+    display:block;
+    }
+    .li5 {
+            background-image: url("images (2).jpg");
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+    background-position: center;
+    padding-top: 280px;
+    border: 8px black double;
+    border-radius: 10px;
+    display:block;
+    }
+   .input {
+    width: 44px;
+    height: 44px;
+   }
+      a:link{
+    color: rgb(254, 51, 210);
+   }
+   a:visited {
+    color: red;
+   }
+   a:hover {
+    color:crimson;
+   }
+ 
