@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+     <meta charset="UTF-8"/>
+    <meta name="description" content="this is my short discription of my long cock.">
+    <title>Title of the document</title>
+    </head>
+    <body>
+        <h1>Traveling is for people with time</h1>
+        <p>this paragraph shows that I dont have much to say!</p>
+        <h2>Packages</h2>
+        <p>This paragraph is shown as an example</p>
+        <ul>
+         <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+         <li><a href="https://www.freecodecamp.org/learn" target="_blank"> Private Tours</a></li> 
+        </ul>
+        <h2>Top Itineraries</h2>
+        <figure>
+          <a href="https://www.freecodecamp.org/learn" target="_blank">
+          <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="freecodecamp.org"/>
+          </a>
+          <figcaption>A big pizza</figcaption>
+        </figure>
+        <figure>
+          <a href="https://www.freecodecamp.org/learn" target="_blank">
+          <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="freecodecamp.org"/>
+          </a>
+          <figcaption>A mountain range</figcaption>
+        </figure>
+        <figure>
+          <a href="https://www.freecodecamp.org/learn" target="_blank">
+          <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="freecodecamp.org"/>
+          </a>
+          <figcaption>A boat in the ocean</figcaption>
+        </figure>
+        </body>
+    </html>
