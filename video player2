@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page.</title>
+</head>
+
+<body>
+<main><h1>Video player example.</h1>
+<p>Example of stuff.</p>
+<section>
+    <h2>This is a thing.</h2>
+    <p>It does some stuff.</p>
+    <iframe title="the heavy coin" height="200" width="200"
+        src="https://youtu.be/0TwWHxNZN6w">
+    </iframe>
+    </section>
+<section>
+    <h2>This is another thing.</h2>
+    <p>It does more stuff.</p>
+    <iframe title="Ladybug" height="200" width="200"
+      src="https://youtu.be/j4pwiQGjkUE">
+    
+    </iframe>
+    </section>
+<section>
+    <h2>This is yet ANOTHER thing.</h2>
+    <p>BUT does nothing!</p>
+    <iframe title="the heavy coin updated" height="200" width="200"
+        src="https://youtu.be/qniBtsKJKWI">
+
+    </iframe>
+    </section>
+</main>
+</body>
+
+</html>
