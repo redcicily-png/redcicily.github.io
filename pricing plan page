@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+ 
+    <h1>Pricing Plans</h1>
+   
+    <div class="pricing-container">
+      <div class="pricing-card basic-plan">
+        <h2>Basic</h2>
+        <p>$9/month</p>
+        <hr>
+        <ol class="list">
+          <li class="list1">Access to core features</li>
+          <li class="list2">Email support</li>
+          <li class="list3no">Advanced Analytics</li>
+          <li class="list4no">Custom integrations</li>
+          <li class="list5no">Priority support</li>
+          </ol>
+          <div class="button">
+          <button type="submit" class="submit">Choose Plan</button> 
+          </div>
+      </div>
+      <div class="pricing-card pro-plan">
+        <h2>Pro</h2>
+        <p>$19/month</p>
+        <hr>
+        <ol class="list">
+          <li class="list1">Access to core features</li>
+          <li class="list2">Email support</li>
+          <li class="list3">Advanced Analytics</li>
+          <li class="list4">Custom integrations</li>
+          <li class="list5no">Priority support</li>
+          </ol>
+          <div class="button">
+          <button type="submit" class="submit">Choose Plan</button> 
+          </div>
+      </div>
+      <div class="pricing-card premium-plan">
+        <h2>Premium</h2>
+        <p>$29/month</p>
+        <hr>
+        <ol class="list">
+          <li class="list1">Access to core features</li>
+          <li class="list2">Email support</li>
+          <li class="list3">Advanced Analytics</li>
+          <li class="list4">Custom integrations</li>
+          <li class="list5">Priority support</li>
+          </ol>
+          <div class="button">
+          <button type="submit" class="submit">Choose Plan</button> 
+          </div class="button">
+      </div>
+    </div>
+
+  </body>
+</html>
+
+
+
+
+CSS for top file
+
+.pricing-container {
+  border: 3px solid rgb(0, 0, 0);
+  box-shadow: 4px 4px 8px 4px black;
+  display: flex;
+  flex-wrap: wrap;
+}
+.pricing-card {
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 0 0 200px;
+  margin: 35px;
+  max-width: 200px;
+  height: 390px;
+}
+.basic-plan {
+  order: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.pro-plan {
+  order: 1;
+  flex-grow: 2;
+  background-color: rgb(134, 227, 227);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.premium-plan {
+order: 2;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+p {
+  font-weight: bold;
+  font-size: 25px;
+
+}
+.list {
+    list-style: none;
+    padding-left: 0;
+    margin: 10px;
+}
+.list1::before, .list2::before, .list3::before, .list4::before, .list5::before{
+  display: inline-block;
+  color: green;
+  content: "✓ ";
+}
+.list3no::before, .list4no::before, .list5no::before {
+  color: red;
+  content: "✗ "
+}
+.button {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  height: 40px;
+  padding: 20px;
+}
+.submit {
+  background-color: rgb(253, 187, 64);
+  width: 100%;
+
+}
+.submit:hover {
+  cursor: pointer;
+}
+h1, h2, p {
+  text-align: center;
+  font-family: monospace;
+
+}
+hr {
+  width: 180px;
+  border: none;
+  height: 1px;
+  background-color: rgba( 0, 0, 0 , 50%);
+  filter: blur(1px);
+}
+
+.basic-plan:hover {
+  transform: scale(1.05);
+  box-shadow: 10px 10px;
+
+}
+
+.pro-plan:hover {
+  transform: scale(1.05);
+  box-shadow: 10px 10px;
+
+}
+.premium-plan:hover {
+  transform: scale(1.05);
+  box-shadow: 10px 10px;
+
+}
